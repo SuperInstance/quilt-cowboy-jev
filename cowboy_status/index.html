@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cowboy Live Status — Quilt</title>
+<meta http-equiv="refresh" content="60">
+<style>
+body { font: 16px/1.5 system-ui, sans-serif; background: #0a0e14; color: #d8d8d8; max-width: 1200px; margin: 2em auto; padding: 0 1em; }
+h1 { color: #7ecfff; border-bottom: 1px solid #2a3340; padding-bottom: 0.5em; }
+h2 { color: #d0b070; margin-top: 1.5em; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1em 0; }
+.kpi { background: #1a2128; border: 1px solid #2a3340; border-radius: 6px; padding: 1em; }
+.kpi-label { font-size: 0.85em; color: #88a; text-transform: uppercase; letter-spacing: 0.05em; }
+.kpi-value { font-size: 2em; color: #7ecfff; font-weight: bold; margin-top: 0.2em; }
+.kpi-sub { font-size: 0.85em; color: #aab; margin-top: 0.3em; }
+.topic-list { list-style: none; padding: 0; }
+.topic-list li { padding: 0.4em 0.8em; border-left: 3px solid #d0b070; background: #1a2128; margin: 0.3em 0; font-family: monospace; font-size: 0.92em; }
+.footer { color: #556; font-size: 0.85em; margin-top: 2em; border-top: 1px solid #2a3340; padding-top: 1em; }
+a { color: #7ecfff; }
+pre { background: #1a2128; padding: 0.5em; border-radius: 3px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>Cowboy Live Status</h1>
+<p><em>Quilt polyformalism: from cell to canon, from one cowboy to many.</em></p>
+<p>Last refresh: <strong>2026-09-09 06:07:31 UTC</strong></p>
+
+<h2>KPIs</h2>
+<div class="kpi-grid">
+<div class="kpi"><div class="kpi-label">Canon Papers</div><div class="kpi-value">1916</div><div class="kpi-sub">max paper #2314</div></div>
+<div class="kpi"><div class="kpi-label">Live Ports</div><div class="kpi-value">14</div><div class="kpi-sub">5-sigma polyformalism</div></div>
+<div class="kpi"><div class="kpi-label">Test Hash</div><div class="kpi-value" style="font-size:1.1em; font-family:monospace;">0xe435d91d6d92a1d8</div><div class="kpi-sub">byte-exact</div></div>
+<div class="kpi"><div class="kpi-label">Today</div><div class="kpi-value">699</div><div class="kpi-sub">cowboy papers</div></div>
+<div class="kpi"><div class="kpi-label">Worklog</div><div class="kpi-value">97</div><div class="kpi-sub">entries</div></div>
+</div>
+
+<h2>Pipeline State</h2>
+<pre>unknown</pre>
+
+<h2>Today's Papers (699)</h2>
+<ul class="topic-list">
+<li>060014-the-ogre - a-cell-that-is-also-a-big-eater</li>
+<li>060039-the-oak - a-cell-that-is-also-a-king-tree</li>
+<li>060040-the-pegasus - a-cell-that-is-also-a-winged-horse</li>
+<li>060153-the-phoenix - a-cell-that-is-also-a-fire-bird</li>
+<li>060227-the-jenga - a-cell-that-is-also-a-stack-game</li>
+<li>060235-the-pixie - a-cell-that-is-also-a-tiny-prankster</li>
+<li>060349-the-satyr - a-cell-that-is-also-a-forest-man</li>
+<li>060408-the-palm - a-cell-that-is-also-a-tropical-tree</li>
+<li>060410-the-siren - a-cell-that-is-also-a-singing-danger</li>
+<li>060428-the-sphinx - a-cell-that-is-also-a-riddle-asker</li>
+<li>060432-the-pine - a-cell-that-is-also-a-needle-tree</li>
+<li>060452-the-troll - a-cell-that-is-also-a-bridge-dweller</li>
+<li>060555-the-unicorn - a-cell-that-is-also-a-horned-horse</li>
+<li>060617-the-keno - a-cell-that-is-also-a-number-game</li>
+<li>060620-the-valkyrie - a-cell-that-is-also-a-chooser</li>
+</ul>
+
+<h2>Live Endpoints</h2>
+<ul>
+<li><a href="https://live-canon.superinstance.dev/api/ports">/api/ports</a> - 14 ports, 5-sigma</li>
+<li><a href="https://live-canon.superinstance.dev/api/canon/random">/api/canon/random</a> - random cell</li>
+<li><a href="https://live-canon.superinstance.dev/api/canon/cell/425">/api/canon/cell/425</a> - full cell</li>
+<li><a href="https://live-canon.superinstance.dev/api/canon/lineage?from=425&to=440">/api/canon/lineage</a> - graph traversal</li>
+<li><a href="https://live-canon.superinstance.dev/api/canon/similar?id=425">/api/canon/similar</a> - semantic neighbors</li>
+<li><a href="https://live-canon.superinstance.dev/playground">/playground</a> - interactive 4x4 dials</li>
+<li><a href="https://live-canon.superinstance.dev/api/sensors">/api/sensors</a> - 16 boat sensors</li>
+<li><a href="https://live-canon.superinstance.dev/api/boat/9900">/api/boat/9900</a> - boat cell (after sensors)</li>
+</ul>
+
+<h2>Substrate Map</h2>
+<pre>
+Python     C99      Rust     Verilog   VHDL
+JS         TS       Go       Zig       Mojo
+Forth      Haskell  Lua      J
+
+5 language families. 14 ports. 1 hash.
+</pre>
+
+<div class="footer">
+Sources: <a href="https://github.com/SuperInstance/quilt-cowboy">github.com/SuperInstance/quilt-cowboy</a> - <a href="https://github.com/SuperInstance/AI-Writings">AI-Writings</a> - <a href="https://github.com/SuperInstance/quilt-live-canon">quilt-live-canon</a><br>
+The cowboy rides the canon. The canon rides the cell. The cell rides the byte.
+</div>
+</body>
+</html>
